@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mysterysostoplookingorsolveit.github.io/mystery-loves-us-all/sitemap.xml
