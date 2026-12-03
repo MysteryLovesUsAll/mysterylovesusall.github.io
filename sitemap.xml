@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://mysterylovesusall.github.io/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+<url><loc>https://mysterylovesusall.github.io/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
     <image:image><image:loc>https://mysterylovesusall.github.io/assets/blue-marble-original.svg</image:loc><image:title>Original Blue Marble Artwork — Mystery Loves Us All</image:title></image:image>
     <image:image><image:loc>https://mysterylovesusall.github.io/assets/curiosity-begins.svg</image:loc><image:title>Mystery Loves Us All — Curiosity Is Where the Story Begins</image:title></image:image>
   </url>
-  <url><loc>https://mysterylovesusall.github.io/about/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+<url><loc>https://mysterylovesusall.github.io/about/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://mysterylovesusall.github.io/assets/blue-marble-original.svg</image:loc><image:title>Blue Marble — About Mystery Loves Us All</image:title></image:image>
   </url>
-  <url><loc>https://mysterylovesusall.github.io/mystery-imagery/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+<url><loc>https://mysterylovesusall.github.io/mystery-imagery/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://mysterylovesusall.github.io/assets/blue-marble-study.svg</image:loc><image:title>Mystery Imagery — Blue Marble Studies</image:title></image:image>
     <image:image><image:loc>https://mysterylovesusall.github.io/assets/publication-mockup.svg</image:loc><image:title>Publication Study — Mystery Loves Us All</image:title></image:image>
     <image:image><image:loc>https://mysterylovesusall.github.io/assets/curiosity-begins.svg</image:loc><image:title>Curiosity Is Where the Story Begins</image:title></image:image>
