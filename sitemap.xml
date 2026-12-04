@@ -1,29 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url><loc>https://mysterylovesusall.github.io/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <image:image><image:loc>https://mysterylovesusall.github.io/assets/blue-marble-original.svg</image:loc><image:title>Original Blue Marble Artwork — Mystery Loves Us All</image:title></image:image>
-    <image:image><image:loc>https://mysterylovesusall.github.io/assets/curiosity-begins.svg</image:loc><image:title>Mystery Loves Us All — Curiosity Is Where the Story Begins</image:title></image:image>
-  </url>
-<url><loc>https://mysterylovesusall.github.io/about/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
-    <image:image><image:loc>https://mysterylovesusall.github.io/assets/blue-marble-original.svg</image:loc><image:title>Blue Marble — About Mystery Loves Us All</image:title></image:image>
-  </url>
-<url><loc>https://mysterylovesusall.github.io/mystery-imagery/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
-    <image:image><image:loc>https://mysterylovesusall.github.io/assets/blue-marble-study.svg</image:loc><image:title>Mystery Imagery — Blue Marble Studies</image:title></image:image>
-    <image:image><image:loc>https://mysterylovesusall.github.io/assets/publication-mockup.svg</image:loc><image:title>Publication Study — Mystery Loves Us All</image:title></image:image>
-    <image:image><image:loc>https://mysterylovesusall.github.io/assets/curiosity-begins.svg</image:loc><image:title>Curiosity Is Where the Story Begins</image:title></image:image>
-    <image:image><image:loc>https://mysterylovesusall.github.io/assets/blue-marble-night.svg</image:loc><image:title>Blue Marble Night Study</image:title></image:image>
-  </url>
-<url><loc>https://mysterylovesusall.github.io/campaign/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-<url><loc>https://mysterylovesusall.github.io/who-is-the-firestarter/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-<url><loc>https://mysterylovesusall.github.io/the-firestarter-kunasace/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-<url><loc>https://mysterylovesusall.github.io/kunasace-oracle/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-<url><loc>https://mysterylovesusall.github.io/kunasace-archive/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-<url><loc>https://mysterylovesusall.github.io/kunasace-archive/film/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-<url><loc>https://mysterylovesusall.github.io/kunasace-archive/face-behind-the-art/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-<url><loc>https://mysterylovesusall.github.io/kunasace-archive/visualizers/let-me-surf/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-<url><loc>https://mysterylovesusall.github.io/kunasace-archive/artist-profile/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-<url><loc>https://mysterylovesusall.github.io/kunasace-archive/infinity/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-<url><loc>https://mysterylovesusall.github.io/kunasace-archive/the-ninth-door/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-<url><loc>https://mysterylovesusall.github.io/kunasace-archive/incident-ledger/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-<url><loc>https://mysterylovesusall.github.io/kunasace-archive/are-you-looking-for-him/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://mysterylovesusall.github.io/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/about/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/campaign/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/mystery-imagery/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-archive/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-archive/ashen-meridian/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-archive/visualizers/so-fancy-lexi/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-archive/kunasacelexiexplained/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-archive/lexi-track-spotlight/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-archive/the-man-in-violet/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-archive/are-you-looking-for-him/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-archive/the-eighth-signal/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-archive/the-ninth-door/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-archive/infinity/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-archive/artist-profile/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-signal-index/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasacelotus/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/who-is-the-firestarter/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-oracle/</loc></url>
 </urlset>
